@@ -243,7 +243,7 @@
     {
       "name": "Homelab",
       "featured": true,
-      "url": "https://luisse.pro/en/homelab",
+      "url": "https://luisse.pro/homelab",
       "description": "My own infrastructure at home: a Proxmox server on a mini PC, two NAS with 3-2-1 backups and an encrypted cloud copy, monitoring of machines and services, and remote access only through a VPN, with no open ports.",
       "role": "Design, build and operations.",
       "stack": [
