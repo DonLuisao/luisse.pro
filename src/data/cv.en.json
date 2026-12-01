@@ -1,9 +1,9 @@
 {
   "basics": {
     "name": "Luis Sánchez Elvira",
-    "headline": "Systems, support and code.",
-    "role": "L1/L2 IT support and junior developer",
-    "summary": "IT professional with L1/L2 support experience at Telefónica Tech and the Spanish Ministry of Foreign Affairs, and web development experience with ASP.NET and JavaScript. I finish my Computer Engineering degree in 2027 and I am looking for a junior role in support, systems or development.",
+    "headline": "Systems, infrastructure and automation.",
+    "role": "Systems and infrastructure · L1/L2 IT support",
+    "summary": "Systems technician with L1/L2 support experience for Telefónica Tech and the Spanish Ministry of Foreign Affairs, currently in the infrastructure area at NTT DATA. I run my own homelab with virtualization, backups and monitoring. I finish my Computer Engineering degree in 2027 and want to grow in systems, cloud and operations.",
     "location": "Madrid, Spain",
     "availability": "Open to new opportunities",
     "email": "luis@luisse.pro",
@@ -20,11 +20,22 @@
     ]
   },
   "about": [
-    "I have worked in L1/L2 support in demanding corporate environments. At Minsait I resolved 10 to 15 L2 incidents a day for Telefónica Tech, with SLA compliance above 95%, and at Ibermática I supported more than 1,000 users at the Spanish Ministry of Foreign Affairs, in an environment with strict security requirements.",
-    "I have also built internal web applications with ASP.NET (C#), JavaScript and SQL Server, working on production code with Git and peer code review.",
-    "I am studying for a BSc in Computer Engineering, with two distinctions with honours, and preparing for the Cisco CCNA. I like building things that work and understanding why the ones that don't are failing: this site, for example, is hosted by me."
+    "I work in systems and infrastructure administration at NTT DATA. Before that I was in L1/L2 support: at Minsait I resolved 10 to 15 incidents a day for Telefónica Tech, with SLA compliance above 95%, and at Ibermática I supported more than 1,000 users at the Spanish Ministry of Foreign Affairs.",
+    "At home I run a homelab: a Proxmox server, two NAS with 3-2-1 backups, monitoring, and services published with no open ports. It's where I test, break and fix what I later use at work.",
+    "I am studying for a BSc in Computer Engineering, with two distinctions with honours, and preparing for the Cisco CCNA."
   ],
   "experience": [
+    {
+      "company": "NTT DATA",
+      "role": "Systems and infrastructure intern",
+      "period": "Oct 2026 – present",
+      "current": true,
+      "bullets": [
+        "Taking part in the administration of Windows and Linux environments, virtualization, storage and backup.",
+        "Infrastructure operations and monitoring, including SAP platforms.",
+        "Automating administration tasks with scripting."
+      ]
+    },
     {
       "company": "Universidad",
       "role": "Web developer intern, Software Development Department",
@@ -32,17 +43,16 @@
       "current": false,
       "bullets": [
         "Developed and maintained internal applications (intranet and academic management) in ASP.NET (C#) with a JavaScript SPA frontend.",
-        "Built new features and fixed bugs in production code, including SQL Server queries and data modelling.",
-        "Worked in a team using Git version control and peer code review."
+        "Built new features and fixed bugs in production code, including SQL Server queries and data modelling."
       ]
     },
     {
       "company": "Minsait",
-      "role": "L2 support, Telefónica Tech project",
+      "role": "L2/L3 support, Telefónica Tech project",
       "period": "Jul 2023 – Sep 2023",
       "current": false,
       "bullets": [
-        "Resolved 10 to 15 L2 incidents a day on Telefónica Tech products (background music, fleet and content management), with SLA compliance above 95%.",
+        "Resolved 10 to 15 L2/L3 incidents a day on Telefónica Tech products (background music, fleet and content management), with SLA compliance above 95%.",
         "Provided technical support and mentoring to L1 colleagues and on-site technicians, reducing unnecessary escalations.",
         "Managed and tracked tickets in Jira and EasyVista."
       ]
@@ -53,19 +63,19 @@
       "period": "Mar 2023 – Jun 2023",
       "current": false,
       "bullets": [
-        "Provided L1/L2 support to more than 1,000 MAEC users, in an environment with strict security requirements.",
         "Administered Active Directory (users, groups and permissions) and provided advanced Microsoft 365 support.",
-        "Installed and maintained corporate hardware: printers, fingerprint readers and peripherals."
+        "Restored service at a consulate that had been without network or server for 3 hours: diagnosed a failed UPS remotely and coordinated a controlled power-up of the infrastructure.",
+        "Provided L1/L2 support to more than 1,000 users in an environment with strict security requirements, and installed and maintained corporate hardware."
       ]
     },
     {
       "company": "Aslam New IT",
-      "role": "Programmer analyst intern and technical support",
+      "role": "Technical support and programmer analyst intern",
       "period": "Oct 2020 – Jun 2022",
       "current": false,
       "bullets": [
-        "Programmer analyst (Mar 2022 – Jun 2022): resolved software incidents, diagnosed issues with SQL queries and tracked bugs in Jira.",
-        "Technical support (Oct 2020 – Nov 2021): on-site and remote support to internal users in Spanish and English, device imaging with SCCM and basic Active Directory administration."
+        "Technical support (Oct 2020 – Nov 2021): device imaging with SCCM, Active Directory administration, and on-site and remote support to internal users in Spanish and English.",
+        "Programmer analyst (Mar 2022 – Jun 2022): resolved software incidents, diagnosed issues with SQL queries and tracked bugs in Jira."
       ]
     }
   ],
@@ -103,43 +113,10 @@
   ],
   "skills": [
     {
-      "group": "Development",
+      "group": "Systems",
       "items": [
         {
-          "name": "JavaScript",
-          "level": "Intermediate"
-        },
-        {
-          "name": "C# / .NET (ASP.NET)",
-          "level": "Intermediate"
-        },
-        {
-          "name": "Java",
-          "level": "Intermediate"
-        },
-        {
-          "name": "Python",
-          "level": "Intermediate"
-        },
-        {
-          "name": "SQL (SQL Server, SQLite)",
-          "level": "Intermediate"
-        },
-        {
-          "name": "Node.js / Express",
-          "level": "Intermediate"
-        },
-        {
-          "name": "Git / GitHub",
-          "level": "Intermediate"
-        }
-      ]
-    },
-    {
-      "group": "Systems and support",
-      "items": [
-        {
-          "name": "Windows 10/11",
+          "name": "Windows 10/11 and Windows Server",
           "level": "Advanced"
         },
         {
@@ -156,19 +133,44 @@
         },
         {
           "name": "Linux",
-          "level": "User"
+          "level": "Intermediate"
+        },
+        {
+          "name": "Proxmox VE",
+          "level": "Basic"
         },
         {
           "name": "Docker",
           "level": "Basic"
+        },
+        {
+          "name": "Synology and QNAP NAS",
+          "level": "Intermediate"
         }
       ]
     },
     {
-      "group": "Networking",
+      "group": "Backup and monitoring",
       "items": [
         {
-          "name": "TCP/IP and the OSI model",
+          "name": "3-2-1 backup strategy",
+          "level": "Intermediate"
+        },
+        {
+          "name": "Hyper Backup and rclone",
+          "level": "Intermediate"
+        },
+        {
+          "name": "Beszel and Uptime Kuma",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    {
+      "group": "Networking and access",
+      "items": [
+        {
+          "name": "TCP/IP, DNS and the OSI model",
           "level": "In training (CCNA)"
         },
         {
@@ -176,8 +178,50 @@
           "level": "In training (CCNA)"
         },
         {
-          "name": "Routing and switching",
-          "level": "In training (CCNA)"
+          "name": "Managed switch",
+          "level": "Basic"
+        },
+        {
+          "name": "Tailscale and Cloudflare Tunnel",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    {
+      "group": "Automation",
+      "items": [
+        {
+          "name": "Bash",
+          "level": "Basic"
+        },
+        {
+          "name": "Python",
+          "level": "Intermediate"
+        },
+        {
+          "name": "GitHub Actions",
+          "level": "Intermediate"
+        },
+        {
+          "name": "Git / GitHub",
+          "level": "Intermediate"
+        }
+      ]
+    },
+    {
+      "group": "Development",
+      "items": [
+        {
+          "name": "C# / .NET (ASP.NET)",
+          "level": "Intermediate"
+        },
+        {
+          "name": "JavaScript / Node.js",
+          "level": "Intermediate"
+        },
+        {
+          "name": "SQL (SQL Server, SQLite)",
+          "level": "Intermediate"
         }
       ]
     },
@@ -197,31 +241,20 @@
   ],
   "projects": [
     {
-      "name": "Fichario",
+      "name": "Homelab",
       "featured": true,
-      "url": "https://repaso.luisse.pro",
-      "description": "A flashcard and quiz web app with user accounts and sync across devices. I host it on my own server, and it has a read-only demo you can try without signing up.",
-      "role": "Design, full-stack development and deployment.",
+      "url": "https://luisse.pro/en/homelab",
+      "description": "My own infrastructure at home: a Proxmox server on a mini PC, two NAS with 3-2-1 backups and an encrypted cloud copy, monitoring of machines and services, and remote access only through a VPN, with no open ports.",
+      "role": "Design, build and operations.",
       "stack": [
-        "JavaScript",
-        "Node.js",
-        "Express",
-        "SQLite",
-        "HTML/CSS",
-        "Docker"
-      ]
-    },
-    {
-      "name": "Python web scraper",
-      "featured": false,
-      "url": "",
-      "description": "A script that automates extracting and processing data from web pages, cutting the time spent collecting it by hand.",
-      "role": "Development and maintenance.",
-      "stack": [
-        "Python",
-        "BeautifulSoup",
-        "Requests",
-        "Git"
+        "Proxmox VE",
+        "Synology",
+        "QNAP",
+        "rclone",
+        "Beszel",
+        "Uptime Kuma",
+        "Tailscale",
+        "Cloudflare Tunnel"
       ]
     },
     {
@@ -238,6 +271,21 @@
         "Caddy",
         "Cloudflare Tunnel",
         "Tailscale"
+      ]
+    },
+    {
+      "name": "Repaso",
+      "featured": false,
+      "url": "https://repaso.luisse.pro",
+      "description": "A flashcard and quiz web app with user accounts and sync across devices. I host it on my own server, and it has a read-only demo you can try without signing up.",
+      "role": "Design, full-stack development and deployment.",
+      "stack": [
+        "JavaScript",
+        "Node.js",
+        "Express",
+        "SQLite",
+        "HTML/CSS",
+        "Docker"
       ]
     }
   ],
@@ -272,8 +320,8 @@
     ]
   },
   "meta": {
-    "title": "Luis Sánchez Elvira | IT support and development",
-    "description": "CV of Luis Sánchez Elvira: L1/L2 IT support and junior developer based in Madrid. Experience, stack, projects and contact.",
+    "title": "Luis Sánchez Elvira | Systems and infrastructure",
+    "description": "CV of Luis Sánchez Elvira: systems, infrastructure and IT support in Madrid. Experience, stack, projects and contact.",
     "pdf": "/Luis-Sanchez-Elvira-CV-EN.pdf"
   },
   "ui": {

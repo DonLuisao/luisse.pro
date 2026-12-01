@@ -1,9 +1,9 @@
 {
   "basics": {
     "name": "Luis Sánchez Elvira",
-    "headline": "Sistemas, soporte y código.",
-    "role": "Soporte IT N1/N2 y desarrollador junior",
-    "summary": "Profesional de IT con experiencia en soporte N1/N2 en Telefónica Tech y el Ministerio de Asuntos Exteriores, y en desarrollo web con ASP.NET y JavaScript. Termino Ingeniería Informática en 2027 y busco un puesto junior en soporte, sistemas o desarrollo.",
+    "headline": "Sistemas, infraestructura y automatización.",
+    "role": "Sistemas e infraestructura · Soporte IT N1/N2",
+    "summary": "Técnico de sistemas con experiencia en soporte N1/N2 para Telefónica Tech y el Ministerio de Asuntos Exteriores, y actualmente en el área de infraestructura de NTT DATA. Mantengo un homelab propio con virtualización, copias de seguridad y monitorización. Termino Ingeniería Informática en 2027 y busco crecer en sistemas, cloud y operaciones.",
     "location": "Madrid",
     "availability": "Disponible para nuevas oportunidades",
     "email": "luis@luisse.pro",
@@ -20,11 +20,22 @@
     ]
   },
   "about": [
-    "He trabajado en soporte N1/N2 en entornos corporativos exigentes. En Minsait resolvía entre 10 y 15 incidencias N2 al día para Telefónica Tech, con un cumplimiento de SLA superior al 95 %, y en Ibermática di soporte a más de 1.000 usuarios del Ministerio de Asuntos Exteriores, en un entorno con altos requisitos de seguridad.",
-    "También he desarrollado aplicaciones web internas con ASP.NET (C#), JavaScript y SQL Server, trabajando sobre código en producción con Git y revisión de código entre compañeros.",
-    "Curso el Grado en Ingeniería Informática, con dos matrículas de honor, y preparo la certificación Cisco CCNA. Me gusta construir cosas que funcionan y entender por qué fallan las que no: esta web, por ejemplo, la alojo yo mismo."
+    "Trabajo en administración de sistemas e infraestructura en NTT DATA. Antes estuve en soporte N1/N2: en Minsait resolvía entre 10 y 15 incidencias al día para Telefónica Tech, con un cumplimiento de SLA superior al 95 %, y en Ibermática di soporte a más de 1.000 usuarios del Ministerio de Asuntos Exteriores.",
+    "En casa mantengo un homelab: un servidor Proxmox, dos NAS con copias 3-2-1, monitorización y servicios publicados sin puertos abiertos. Ahí pruebo, rompo y arreglo lo que luego aplico en el trabajo.",
+    "Curso el Grado en Ingeniería Informática, con dos matrículas de honor, y preparo la certificación Cisco CCNA."
   ],
   "experience": [
+    {
+      "company": "NTT DATA",
+      "role": "Prácticas en sistemas e infraestructura",
+      "period": "oct 2026 – actualidad",
+      "current": true,
+      "bullets": [
+        "Participo en la administración de entornos Windows y Linux, virtualización, almacenamiento y backup.",
+        "Operación y monitorización de infraestructura, incluidas plataformas SAP.",
+        "Automatización de tareas de administración con scripting."
+      ]
+    },
     {
       "company": "Universidad",
       "role": "Desarrollador web en prácticas, Departamento de Desarrollo de Software",
@@ -32,17 +43,16 @@
       "current": false,
       "bullets": [
         "Desarrollo y mantenimiento de aplicaciones internas (intranet y gestión académica) en ASP.NET (C#) con frontend SPA en JavaScript.",
-        "Nuevas funcionalidades y corrección de errores sobre código en producción, incluidas consultas y modelado en SQL Server.",
-        "Trabajo en equipo con control de versiones en Git y revisión de código entre compañeros."
+        "Nuevas funcionalidades y corrección de errores sobre código en producción, incluidas consultas y modelado en SQL Server."
       ]
     },
     {
       "company": "Minsait",
-      "role": "Soporte N2, proyecto Telefónica Tech",
+      "role": "Soporte N2/N3, proyecto Telefónica Tech",
       "period": "jul 2023 – sep 2023",
       "current": false,
       "bullets": [
-        "Resolución de 10 a 15 incidencias N2 diarias sobre productos de Telefónica Tech (hilo musical, gestión de flotas y de contenidos), con cumplimiento de SLA superior al 95 %.",
+        "Resolución de 10 a 15 incidencias N2/N3 diarias sobre productos de Telefónica Tech (hilo musical, gestión de flotas y de contenidos), con cumplimiento de SLA superior al 95 %.",
         "Apoyo técnico y mentorización a compañeros de N1 y técnicos on-site, reduciendo escalados innecesarios.",
         "Gestión y trazabilidad de tickets con Jira y EasyVista."
       ]
@@ -53,19 +63,19 @@
       "period": "mar 2023 – jun 2023",
       "current": false,
       "bullets": [
-        "Atención N1/N2 a más de 1.000 usuarios del MAEC, en un entorno con altos requisitos de seguridad.",
         "Administración de Active Directory (usuarios, grupos y permisos) y soporte avanzado de Microsoft 365.",
-        "Instalación y mantenimiento de hardware corporativo: impresoras, lectores de huella y periféricos."
+        "Restablecí el servicio de un consulado que llevaba 3 horas sin red ni servidor: diagnostiqué en remoto un fallo del SAI y coordiné el arranque ordenado de la infraestructura.",
+        "Soporte N1/N2 a más de 1.000 usuarios en un entorno con altos requisitos de seguridad, e instalación y mantenimiento de hardware corporativo."
       ]
     },
     {
       "company": "Aslam New IT",
-      "role": "Analista programador en prácticas y soporte técnico",
+      "role": "Soporte técnico y analista programador en prácticas",
       "period": "oct 2020 – jun 2022",
       "current": false,
       "bullets": [
-        "Analista programador (mar 2022 – jun 2022): resolución de incidencias de software, diagnóstico con consultas SQL y seguimiento de bugs en Jira.",
-        "Soporte técnico (oct 2020 – nov 2021): atención presencial y remota a usuarios internos en español e inglés, maquetación de equipos con SCCM y administración básica de Active Directory."
+        "Soporte técnico (oct 2020 – nov 2021): maquetación de equipos con SCCM, administración de Active Directory y atención presencial y remota a usuarios internos en español e inglés.",
+        "Analista programador (mar 2022 – jun 2022): resolución de incidencias de software, diagnóstico con consultas SQL y seguimiento de bugs en Jira."
       ]
     }
   ],
@@ -103,43 +113,10 @@
   ],
   "skills": [
     {
-      "group": "Desarrollo",
+      "group": "Sistemas",
       "items": [
         {
-          "name": "JavaScript",
-          "level": "Intermedio"
-        },
-        {
-          "name": "C# / .NET (ASP.NET)",
-          "level": "Intermedio"
-        },
-        {
-          "name": "Java",
-          "level": "Intermedio"
-        },
-        {
-          "name": "Python",
-          "level": "Intermedio"
-        },
-        {
-          "name": "SQL (SQL Server, SQLite)",
-          "level": "Intermedio"
-        },
-        {
-          "name": "Node.js / Express",
-          "level": "Intermedio"
-        },
-        {
-          "name": "Git / GitHub",
-          "level": "Intermedio"
-        }
-      ]
-    },
-    {
-      "group": "Sistemas y soporte",
-      "items": [
-        {
-          "name": "Windows 10/11",
+          "name": "Windows 10/11 y Windows Server",
           "level": "Avanzado"
         },
         {
@@ -156,19 +133,44 @@
         },
         {
           "name": "Linux",
-          "level": "Usuario"
+          "level": "Intermedio"
+        },
+        {
+          "name": "Proxmox VE",
+          "level": "Básico"
         },
         {
           "name": "Docker",
           "level": "Básico"
+        },
+        {
+          "name": "NAS Synology y QNAP",
+          "level": "Intermedio"
         }
       ]
     },
     {
-      "group": "Redes",
+      "group": "Backup y monitorización",
       "items": [
         {
-          "name": "TCP/IP y modelo OSI",
+          "name": "Estrategia 3-2-1",
+          "level": "Intermedio"
+        },
+        {
+          "name": "Hyper Backup y rclone",
+          "level": "Intermedio"
+        },
+        {
+          "name": "Beszel y Uptime Kuma",
+          "level": "Intermedio"
+        }
+      ]
+    },
+    {
+      "group": "Redes y acceso",
+      "items": [
+        {
+          "name": "TCP/IP, DNS y modelo OSI",
           "level": "En formación (CCNA)"
         },
         {
@@ -176,8 +178,50 @@
           "level": "En formación (CCNA)"
         },
         {
-          "name": "Routing y switching",
-          "level": "En formación (CCNA)"
+          "name": "Switch gestionable",
+          "level": "Básico"
+        },
+        {
+          "name": "Tailscale y Cloudflare Tunnel",
+          "level": "Intermedio"
+        }
+      ]
+    },
+    {
+      "group": "Automatización",
+      "items": [
+        {
+          "name": "Bash",
+          "level": "Básico"
+        },
+        {
+          "name": "Python",
+          "level": "Intermedio"
+        },
+        {
+          "name": "GitHub Actions",
+          "level": "Intermedio"
+        },
+        {
+          "name": "Git / GitHub",
+          "level": "Intermedio"
+        }
+      ]
+    },
+    {
+      "group": "Desarrollo",
+      "items": [
+        {
+          "name": "C# / .NET (ASP.NET)",
+          "level": "Intermedio"
+        },
+        {
+          "name": "JavaScript / Node.js",
+          "level": "Intermedio"
+        },
+        {
+          "name": "SQL (SQL Server, SQLite)",
+          "level": "Intermedio"
         }
       ]
     },
@@ -197,31 +241,20 @@
   ],
   "projects": [
     {
-      "name": "Repaso",
+      "name": "Homelab",
       "featured": true,
-      "url": "https://repaso.luisse.pro",
-      "description": "Aplicación web de tarjetas de estudio y tests, con cuentas de usuario y sincronización entre dispositivos. La alojo en mi propio servidor y tiene una demo de solo lectura que se puede probar sin registrarse.",
-      "role": "Diseño, desarrollo full-stack y despliegue.",
+      "url": "https://luisse.pro/homelab",
+      "description": "Infraestructura propia en casa: servidor Proxmox en un mini PC, dos NAS con copias 3-2-1 y copia cifrada en la nube, monitorización de equipos y servicios, y acceso remoto solo por VPN, sin puertos abiertos.",
+      "role": "Diseño, montaje y operación.",
       "stack": [
-        "JavaScript",
-        "Node.js",
-        "Express",
-        "SQLite",
-        "HTML/CSS",
-        "Docker"
-      ]
-    },
-    {
-      "name": "Web scraper en Python",
-      "featured": false,
-      "url": "",
-      "description": "Script que automatiza la extracción y el procesado de datos de páginas web, y reduce el tiempo de recogida manual.",
-      "role": "Desarrollo y mantenimiento.",
-      "stack": [
-        "Python",
-        "BeautifulSoup",
-        "Requests",
-        "Git"
+        "Proxmox VE",
+        "Synology",
+        "QNAP",
+        "rclone",
+        "Beszel",
+        "Uptime Kuma",
+        "Tailscale",
+        "Cloudflare Tunnel"
       ]
     },
     {
@@ -238,6 +271,21 @@
         "Caddy",
         "Cloudflare Tunnel",
         "Tailscale"
+      ]
+    },
+    {
+      "name": "Repaso",
+      "featured": false,
+      "url": "https://repaso.luisse.pro",
+      "description": "Aplicación web de tarjetas de estudio y tests, con cuentas de usuario y sincronización entre dispositivos. La alojo en mi propio servidor y tiene una demo de solo lectura que se puede probar sin registrarse.",
+      "role": "Diseño, desarrollo full-stack y despliegue.",
+      "stack": [
+        "JavaScript",
+        "Node.js",
+        "Express",
+        "SQLite",
+        "HTML/CSS",
+        "Docker"
       ]
     }
   ],
@@ -272,8 +320,8 @@
     ]
   },
   "meta": {
-    "title": "Luis Sánchez Elvira | Soporte IT y desarrollo",
-    "description": "CV de Luis Sánchez Elvira: soporte IT N1/N2 y desarrollador junior en Madrid. Experiencia, stack, proyectos y contacto.",
+    "title": "Luis Sánchez Elvira | Sistemas e infraestructura",
+    "description": "CV de Luis Sánchez Elvira: sistemas, infraestructura y soporte IT en Madrid. Experiencia, stack, proyectos y contacto.",
     "pdf": "/Luis-Sanchez-Elvira-CV-ES.pdf"
   },
   "ui": {

@@ -239,6 +239,7 @@ main,
 
 /* Portada ----------------------------------------------------------- */
 .hero {
+  container-type: inline-size;
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 23rem);
   gap: 2rem 3.5rem;
@@ -247,7 +248,9 @@ main,
 }
 
 .hero h1 {
-  font-size: clamp(3rem, 10.5vw, 6.75rem);
+  /* Se ajusta al ancho de su columna para que la palabra más larga
+     ("infraestructura") quepa sin pisar el texto de al lado. */
+  font-size: clamp(2.5rem, calc((100cqi - 26.5rem) / 6.6), 6.75rem);
   font-weight: 700;
   line-height: 0.94;
   letter-spacing: -0.04em;
@@ -296,6 +299,10 @@ main,
 @media (max-width: 54rem) {
   .hero {
     grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.5rem, calc(100cqi / 6.6), 6.75rem);
   }
 }
 
