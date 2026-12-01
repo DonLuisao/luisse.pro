@@ -3,7 +3,7 @@
     "name": "Luis Sánchez Elvira",
     "headline": "Sistemas, infraestructura y automatización.",
     "role": "Sistemas e infraestructura · Soporte IT N1/N2",
-    "summary": "Técnico de sistemas con experiencia en soporte N1/N2 para Telefónica Tech y el Ministerio de Asuntos Exteriores, y actualmente en el área de infraestructura de NTT DATA. Mantengo un homelab propio con virtualización, copias de seguridad y monitorización. Termino Ingeniería Informática en 2027 y busco crecer en sistemas, cloud y operaciones.",
+    "summary": "Técnico de sistemas con experiencia en soporte N1/N2 para Telefónica Tech y el Ministerio de Asuntos Exteriores, ahora en el área de infraestructura de NTT DATA. Mantengo un homelab propio con virtualización, backup y monitorización. Termino Ingeniería Informática en 2027.",
     "location": "Madrid",
     "availability": "Disponible para nuevas oportunidades",
     "email": "luis@luisse.pro",
@@ -31,8 +31,7 @@
       "period": "oct 2026 – actualidad",
       "current": true,
       "bullets": [
-        "Participo en la administración de entornos Windows y Linux, virtualización, almacenamiento y backup.",
-        "Operación y monitorización de infraestructura, incluidas plataformas SAP.",
+        "Participo en la administración de entornos Windows y Linux, virtualización, almacenamiento, backup y monitorización.",
         "Automatización de tareas de administración con scripting."
       ]
     },
@@ -42,8 +41,7 @@
       "period": "feb 2024 – may 2024",
       "current": false,
       "bullets": [
-        "Desarrollo y mantenimiento de aplicaciones internas (intranet y gestión académica) en ASP.NET (C#) con frontend SPA en JavaScript.",
-        "Nuevas funcionalidades y corrección de errores sobre código en producción, incluidas consultas y modelado en SQL Server."
+        "Desarrollo y mantenimiento de aplicaciones internas en ASP.NET (C#), JavaScript y SQL Server, con Git y revisión de código."
       ]
     },
     {
@@ -65,7 +63,7 @@
       "bullets": [
         "Administración de Active Directory (usuarios, grupos y permisos) y soporte avanzado de Microsoft 365.",
         "Restablecí el servicio de un consulado que llevaba 3 horas sin red ni servidor: diagnostiqué en remoto un fallo del SAI y coordiné el arranque ordenado de la infraestructura.",
-        "Soporte N1/N2 a más de 1.000 usuarios en un entorno con altos requisitos de seguridad, e instalación y mantenimiento de hardware corporativo."
+        "Soporte N1/N2 a más de 1.000 usuarios en un entorno con altos requisitos de seguridad."
       ]
     },
     {
@@ -74,8 +72,8 @@
       "period": "oct 2020 – jun 2022",
       "current": false,
       "bullets": [
-        "Soporte técnico (oct 2020 – nov 2021): maquetación de equipos con SCCM, administración de Active Directory y atención presencial y remota a usuarios internos en español e inglés.",
-        "Analista programador (mar 2022 – jun 2022): resolución de incidencias de software, diagnóstico con consultas SQL y seguimiento de bugs en Jira."
+        "Soporte técnico (2020–2021): maquetación de equipos con SCCM, Active Directory y atención a usuarios en español e inglés.",
+        "Analista programador (2022): incidencias de software, diagnóstico con SQL y seguimiento de bugs en Jira."
       ]
     }
   ],
@@ -146,6 +144,14 @@
         {
           "name": "NAS Synology y QNAP",
           "level": "Intermedio"
+        },
+        {
+          "name": "Jira",
+          "level": "Avanzado"
+        },
+        {
+          "name": "EasyVista",
+          "level": "Avanzado"
         }
       ]
     },
@@ -224,19 +230,6 @@
           "level": "Intermedio"
         }
       ]
-    },
-    {
-      "group": "Ticketing",
-      "items": [
-        {
-          "name": "Jira",
-          "level": "Avanzado"
-        },
-        {
-          "name": "EasyVista",
-          "level": "Avanzado"
-        }
-      ]
     }
   ],
   "projects": [
@@ -244,7 +237,7 @@
       "name": "Homelab",
       "featured": true,
       "url": "https://luisse.pro/homelab",
-      "description": "Infraestructura propia en casa: servidor Proxmox en un mini PC, dos NAS con copias 3-2-1 y copia cifrada en la nube, monitorización de equipos y servicios, y acceso remoto solo por VPN, sin puertos abiertos.",
+      "description": "Servidor Proxmox, dos NAS con copias 3-2-1 y copia cifrada en la nube, monitorización y acceso remoto solo por VPN.",
       "role": "Diseño, montaje y operación.",
       "stack": [
         "Proxmox VE",
@@ -261,7 +254,7 @@
       "name": "Esta web",
       "featured": false,
       "url": "https://github.com/DonLuisao/luisse.pro",
-      "description": "Sitio estático generado desde un único archivo de datos por idioma, con controles de calidad y despliegue automático en GitHub Actions. Se sirve desde una Raspberry Pi 4 con Docker y Caddy, a través de un túnel de Cloudflare y sin puertos abiertos.",
+      "description": "Web estática con despliegue automático en GitHub Actions, servida desde una Raspberry Pi por un túnel de Cloudflare, sin puertos abiertos.",
       "role": "Diseño, desarrollo y autoalojamiento.",
       "stack": [
         "Astro",
@@ -277,7 +270,7 @@
       "name": "Repaso",
       "featured": false,
       "url": "https://repaso.luisse.pro",
-      "description": "Aplicación web de tarjetas de estudio y tests, con cuentas de usuario y sincronización entre dispositivos. La alojo en mi propio servidor y tiene una demo de solo lectura que se puede probar sin registrarse.",
+      "description": "Aplicación web de tarjetas de estudio con cuentas de usuario, alojada en mi propio servidor.",
       "role": "Diseño, desarrollo full-stack y despliegue.",
       "stack": [
         "JavaScript",

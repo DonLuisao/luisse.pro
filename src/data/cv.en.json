@@ -3,7 +3,7 @@
     "name": "Luis Sánchez Elvira",
     "headline": "Systems, infrastructure and automation.",
     "role": "Systems and infrastructure · L1/L2 IT support",
-    "summary": "Systems technician with L1/L2 support experience for Telefónica Tech and the Spanish Ministry of Foreign Affairs, currently in the infrastructure area at NTT DATA. I run my own homelab with virtualization, backups and monitoring. I finish my Computer Engineering degree in 2027 and want to grow in systems, cloud and operations.",
+    "summary": "Systems technician with L1/L2 support experience for Telefónica Tech and the Spanish Ministry of Foreign Affairs, now in the infrastructure area at NTT DATA. I run my own homelab with virtualization, backups and monitoring. I finish my Computer Engineering degree in 2027.",
     "location": "Madrid, Spain",
     "availability": "Open to new opportunities",
     "email": "luis@luisse.pro",
@@ -31,8 +31,7 @@
       "period": "Oct 2026 – present",
       "current": true,
       "bullets": [
-        "Taking part in the administration of Windows and Linux environments, virtualization, storage and backup.",
-        "Infrastructure operations and monitoring, including SAP platforms.",
+        "Administering Windows and Linux environments, virtualization, storage, backup and monitoring.",
         "Automating administration tasks with scripting."
       ]
     },
@@ -42,8 +41,7 @@
       "period": "Feb 2024 – May 2024",
       "current": false,
       "bullets": [
-        "Developed and maintained internal applications (intranet and academic management) in ASP.NET (C#) with a JavaScript SPA frontend.",
-        "Built new features and fixed bugs in production code, including SQL Server queries and data modelling."
+        "Developed and maintained internal applications in ASP.NET (C#), JavaScript and SQL Server, with Git and peer code review."
       ]
     },
     {
@@ -52,8 +50,8 @@
       "period": "Jul 2023 – Sep 2023",
       "current": false,
       "bullets": [
-        "Resolved 10 to 15 L2/L3 incidents a day on Telefónica Tech products (background music, fleet and content management), with SLA compliance above 95%.",
-        "Provided technical support and mentoring to L1 colleagues and on-site technicians, reducing unnecessary escalations.",
+        "Resolved 10–15 L2/L3 incidents a day on Telefónica Tech products (background music, fleet and content management), meeting over 95% of SLAs.",
+        "Supported and mentored L1 colleagues and on-site technicians, reducing unnecessary escalations.",
         "Managed and tracked tickets in Jira and EasyVista."
       ]
     },
@@ -64,8 +62,8 @@
       "current": false,
       "bullets": [
         "Administered Active Directory (users, groups and permissions) and provided advanced Microsoft 365 support.",
-        "Restored service at a consulate that had been without network or server for 3 hours: diagnosed a failed UPS remotely and coordinated a controlled power-up of the infrastructure.",
-        "Provided L1/L2 support to more than 1,000 users in an environment with strict security requirements, and installed and maintained corporate hardware."
+        "Restored service at a consulate left without network or server for 3 hours: remotely diagnosed a failed UPS and coordinated a controlled power-up.",
+        "L1/L2 support for more than 1,000 users in a high-security environment."
       ]
     },
     {
@@ -74,8 +72,8 @@
       "period": "Oct 2020 – Jun 2022",
       "current": false,
       "bullets": [
-        "Technical support (Oct 2020 – Nov 2021): device imaging with SCCM, Active Directory administration, and on-site and remote support to internal users in Spanish and English.",
-        "Programmer analyst (Mar 2022 – Jun 2022): resolved software incidents, diagnosed issues with SQL queries and tracked bugs in Jira."
+        "Technical support (2020–2021): device imaging with SCCM, Active Directory and user support in Spanish and English.",
+        "Programmer analyst (2022): software incidents, diagnosis with SQL and bug tracking in Jira."
       ]
     }
   ],
@@ -146,6 +144,14 @@
         {
           "name": "Synology and QNAP NAS",
           "level": "Intermediate"
+        },
+        {
+          "name": "Jira",
+          "level": "Advanced"
+        },
+        {
+          "name": "EasyVista",
+          "level": "Advanced"
         }
       ]
     },
@@ -224,19 +230,6 @@
           "level": "Intermediate"
         }
       ]
-    },
-    {
-      "group": "Ticketing",
-      "items": [
-        {
-          "name": "Jira",
-          "level": "Advanced"
-        },
-        {
-          "name": "EasyVista",
-          "level": "Advanced"
-        }
-      ]
     }
   ],
   "projects": [
@@ -244,7 +237,7 @@
       "name": "Homelab",
       "featured": true,
       "url": "https://luisse.pro/homelab",
-      "description": "My own infrastructure at home: a Proxmox server on a mini PC, two NAS with 3-2-1 backups and an encrypted cloud copy, monitoring of machines and services, and remote access only through a VPN, with no open ports.",
+      "description": "Proxmox server, two NAS with 3-2-1 backups and an encrypted cloud copy, monitoring, and remote access only through a VPN.",
       "role": "Design, build and operations.",
       "stack": [
         "Proxmox VE",
@@ -261,7 +254,7 @@
       "name": "This site",
       "featured": false,
       "url": "https://github.com/DonLuisao/luisse.pro",
-      "description": "A static site generated from a single data file per language, with quality checks and automatic deployment on GitHub Actions. It runs on a Raspberry Pi 4 with Docker and Caddy, behind a Cloudflare tunnel with no open ports.",
+      "description": "Static site with automatic deployment on GitHub Actions, served from a Raspberry Pi through a Cloudflare tunnel, with no open ports.",
       "role": "Design, development and self-hosting.",
       "stack": [
         "Astro",
@@ -277,7 +270,7 @@
       "name": "Repaso",
       "featured": false,
       "url": "https://repaso.luisse.pro",
-      "description": "A flashcard and quiz web app with user accounts and sync across devices. I host it on my own server, and it has a read-only demo you can try without signing up.",
+      "description": "Flashcard web app with user accounts, hosted on my own server.",
       "role": "Design, full-stack development and deployment.",
       "stack": [
         "JavaScript",
