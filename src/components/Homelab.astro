@@ -9,10 +9,13 @@ const cvHref = lang === 'es' ? '/' : '/en/';
 const tiers = ['internet', 'network', 'devices', 'clients'];
 const byId = Object.fromEntries(nodes.map((n) => [n.id, n]));
 const machines = nodes.filter((n) => n.tier === 'devices');
-// Lo que se dibuja en el esquema: los enlaces del panel y, además, el cable del router a cada equipo.
-const network = nodes.find((n) => n.tier === 'network');
+// Lo que se dibuja en el esquema: los enlaces del panel y, además, los cables de red.
+// La fila "Red" se encadena en orden (router → switch) y la última tarjeta va a cada equipo.
+const network = nodes.filter((n) => n.tier === 'network');
+const lastNet = network.at(-1);
 const drawn = [
-  ...(network ? machines.map((m) => ({ from: network.id, to: m.id, kind: 'lan' })) : []),
+  ...network.slice(1).map((n, i) => ({ from: network[i].id, to: n.id, kind: 'lan' })),
+  ...(lastNet ? machines.map((m) => ({ from: lastNet.id, to: m.id, kind: 'lan' })) : []),
   ...links.map(({ from, to, kind }) => ({ from, to, kind })),
 ];
 const kinds = ['tunnel', 'remote', 'backup', 'sync', 'lan'];
@@ -170,17 +173,16 @@ const kinds = ['tunnel', 'remote', 'backup', 'sync', 'lan'];
   const diagram = document.querySelector<HTMLElement>('.diagram');
   const svg = diagram?.querySelector('svg');
   type Link = { from: string; to: string; kind: string };
-  // Lo que va de Internet a un equipo (o al revés) pasa por el router, y así se dibuja:
-  // entra por arriba del router y sale por abajo.
+  // Lo que va de Internet a un equipo (o al revés) pasa por la red, y así se dibuja:
+  // entra por arriba del router, baja por el switch y sale hacia el equipo.
   const tierOf = (id: string) => diagram?.querySelector<HTMLElement>(`[data-node="${id}"]`)?.dataset.tier;
-  const router = diagram?.querySelector<HTMLElement>('[data-tier="network"]')?.dataset.node;
+  const hops = [...(diagram?.querySelectorAll<HTMLElement>('[data-tier="network"]') ?? [])].map((n) => n.dataset.node!);
   const drawnLinks: Link[] = (JSON.parse(diagram?.dataset.links || '[]') as Link[]).flatMap((l) => {
     const ends = [tierOf(l.from), tierOf(l.to)];
-    if (router && ends.includes('internet') && ends.includes('devices')) {
-      return [
-        { ...l, to: router },
-        { ...l, from: router },
-      ];
+    if (hops.length && ends.includes('internet') && ends.includes('devices')) {
+      const up = tierOf(l.from) === 'devices';
+      const path = up ? [l.from, ...[...hops].reverse(), l.to] : [l.from, ...hops, l.to];
+      return path.slice(1).map((to, i) => ({ ...l, from: path[i], to }));
     }
     return [l];
   });

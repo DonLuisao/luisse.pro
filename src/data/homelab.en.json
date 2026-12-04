@@ -83,9 +83,20 @@
     {
       "id": "router",
       "tier": "network",
-      "name": "Lab router",
+      "name": "ASUS lab router",
       "specs": "",
-      "role": "Creates a subnet separate from the home network.",
+      "role": "Creates a network separate from the home network, which sits behind it. No open ports: access is through Tailscale or Cloudflare.",
+      "planned": false,
+      "live": false,
+      "monitor": "",
+      "services": []
+    },
+    {
+      "id": "switch",
+      "tier": "network",
+      "name": "TP-Link TL-SG108E switch",
+      "specs": "8 ports at 1 Gbps, managed",
+      "role": "Connects every machine; the Synology uses two aggregated links.",
       "planned": false,
       "live": false,
       "monitor": "",
@@ -181,6 +192,11 @@
           "monitor": ""
         },
         {
+          "name": "Proxmox backups",
+          "detail": "Receives the Proxmox Backup Server copies over NFS.",
+          "monitor": ""
+        },
+        {
           "name": "Uptime Kuma",
           "detail": "Checks every minute that everything responds.",
           "monitor": ""
@@ -192,14 +208,34 @@
       "tier": "devices",
       "name": "Lenovo ThinkCentre M920q",
       "specs": "i7-8700T, 32 GB RAM, 512 GB SSD",
-      "role": "Lab for virtual machines.",
-      "planned": true,
+      "role": "Virtual machine lab running Proxmox.",
+      "planned": false,
       "live": false,
       "monitor": "",
       "services": [
         {
           "name": "Proxmox VE",
-          "detail": "Virtual machines and containers to try out systems, networking and automation.",
+          "detail": "The hypervisor: virtual machines and containers, managed from the browser.",
+          "monitor": ""
+        },
+        {
+          "name": "Proxmox Backup Server",
+          "detail": "Runs in a VM. Backs up every machine nightly at 3:30 and stores the copies on the QNAP.",
+          "monitor": ""
+        },
+        {
+          "name": "Red Hat lab",
+          "detail": "RHEL 9 machines for practice, with Cockpit in the browser and protected by Cloudflare Access. They start on their own Monday to Friday, 8:00 to 18:00.",
+          "monitor": ""
+        },
+        {
+          "name": "Cloudflare Tunnel",
+          "detail": "Gives access to Cockpit from outside without opening ports.",
+          "monitor": ""
+        },
+        {
+          "name": "Tailscale and Beszel",
+          "detail": "Remote administration and metrics, like the other machines.",
           "monitor": ""
         }
       ]
@@ -252,6 +288,24 @@
       "to": "gdrive",
       "kind": "backup",
       "label": "The Pi uploads that copy to Google Drive with rclone, encrypted."
+    },
+    {
+      "from": "m920q",
+      "to": "qnap",
+      "kind": "backup",
+      "label": "Proxmox Backup Server stores the virtual machines on the QNAP every night."
+    },
+    {
+      "from": "cloudflare",
+      "to": "m920q",
+      "kind": "tunnel",
+      "label": "The Red Hat lab opens in the browser through a second tunnel, only for authorised accounts."
+    },
+    {
+      "from": "tailscale",
+      "to": "m920q",
+      "kind": "remote",
+      "label": "Remote administration of Proxmox."
     }
   ]
 }

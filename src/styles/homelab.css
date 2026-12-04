@@ -163,10 +163,11 @@
   gap: 1rem;
 }
 
-/* La red es una sola tarjeta, centrada encima de los equipos */
+/* La red (router y switch) va en columna, centrada encima de los equipos */
 .tier-network .tier-nodes {
   grid-template-columns: minmax(0, 22rem);
   justify-content: center;
+  row-gap: 2.25rem;
 }
 
 .tier-clients .tier-nodes {

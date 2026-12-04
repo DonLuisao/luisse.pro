@@ -72,9 +72,6 @@ compare(labEs, labEn, 'homelab', '');
     ids.add(n.id);
     if (!TIERS.has(n.tier)) errors.push(`homelab.nodes[${i}].tier: "${n.tier}" no es una fila válida`);
   }
-  if ((labEs.nodes ?? []).filter((n) => n.tier === 'network').length > 1) {
-    errors.push('homelab.nodes: solo puede haber un equipo en la fila "Red"');
-  }
   for (const [i, l] of (labEs.links ?? []).entries()) {
     if (!ids.has(l.from)) errors.push(`homelab.links[${i}].from: no hay ningún equipo "${l.from}"`);
     if (!ids.has(l.to)) errors.push(`homelab.links[${i}].to: no hay ningún equipo "${l.to}"`);

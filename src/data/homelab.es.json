@@ -83,9 +83,20 @@
     {
       "id": "router",
       "tier": "network",
-      "name": "Router del laboratorio",
+      "name": "Router ASUS del laboratorio",
       "specs": "",
-      "role": "Crea una subred separada de la red de casa.",
+      "role": "Crea una red separada de la de casa, que queda detrás. Sin puertos abiertos: se entra por Tailscale o por Cloudflare.",
+      "planned": false,
+      "live": false,
+      "monitor": "",
+      "services": []
+    },
+    {
+      "id": "switch",
+      "tier": "network",
+      "name": "Switch TP-Link TL-SG108E",
+      "specs": "8 puertos a 1 Gbps, gestionable",
+      "role": "Conecta todos los equipos; el Synology va con dos cables agregados.",
       "planned": false,
       "live": false,
       "monitor": "",
@@ -181,6 +192,11 @@
           "monitor": ""
         },
         {
+          "name": "Copias de Proxmox",
+          "detail": "Recibe por NFS las copias de Proxmox Backup Server.",
+          "monitor": ""
+        },
+        {
           "name": "Uptime Kuma",
           "detail": "Comprueba cada minuto que todo responde.",
           "monitor": ""
@@ -192,14 +208,34 @@
       "tier": "devices",
       "name": "Lenovo ThinkCentre M920q",
       "specs": "i7-8700T, 32 GB de RAM, 512 GB de SSD",
-      "role": "Laboratorio para máquinas virtuales.",
-      "planned": true,
+      "role": "Laboratorio de máquinas virtuales con Proxmox.",
+      "planned": false,
       "live": false,
       "monitor": "",
       "services": [
         {
           "name": "Proxmox VE",
-          "detail": "Máquinas virtuales y contenedores para probar sistemas, redes y automatización.",
+          "detail": "El hipervisor: máquinas virtuales y contenedores, gestionados desde el navegador.",
+          "monitor": ""
+        },
+        {
+          "name": "Proxmox Backup Server",
+          "detail": "En una VM. Copia todas las máquinas cada noche a las 3:30 y las guarda en el QNAP.",
+          "monitor": ""
+        },
+        {
+          "name": "Laboratorio de Red Hat",
+          "detail": "Máquinas con RHEL 9 para practicar, con Cockpit en el navegador y protegidas con Cloudflare Access. Se encienden solas de lunes a viernes de 8 a 18.",
+          "monitor": ""
+        },
+        {
+          "name": "Cloudflare Tunnel",
+          "detail": "Da acceso a Cockpit desde fuera sin abrir puertos.",
+          "monitor": ""
+        },
+        {
+          "name": "Tailscale y Beszel",
+          "detail": "Administración remota y métricas, como el resto de equipos.",
           "monitor": ""
         }
       ]
@@ -252,6 +288,24 @@
       "to": "gdrive",
       "kind": "backup",
       "label": "La Pi sube esa copia a Google Drive con rclone, cifrada."
+    },
+    {
+      "from": "m920q",
+      "to": "qnap",
+      "kind": "backup",
+      "label": "Proxmox Backup Server guarda cada noche las máquinas virtuales en el QNAP."
+    },
+    {
+      "from": "cloudflare",
+      "to": "m920q",
+      "kind": "tunnel",
+      "label": "El laboratorio de Red Hat se abre desde el navegador por otro túnel, solo para las cuentas autorizadas."
+    },
+    {
+      "from": "tailscale",
+      "to": "m920q",
+      "kind": "remote",
+      "label": "Administración remota de Proxmox."
     }
   ]
 }

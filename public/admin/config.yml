@@ -319,7 +319,7 @@ collections:
             widget: list
             i18n: duplicate
             summary: "{{fields.from}} → {{fields.to}}"
-            hint: "El cable del router a cada equipo se dibuja solo; aquí van los demás."
+            hint: "Los cables de red se dibujan solos (las tarjetas de la fila Red, en orden, y la última a cada equipo); aquí van los demás."
             fields:
               - { label: Desde (identificador), name: from, widget: string, i18n: duplicate }
               - { label: Hasta (identificador), name: to, widget: string, i18n: duplicate }
